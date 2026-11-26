@@ -15,7 +15,7 @@
 ```yaml
 nome:        "Cainã Pereira"
 localização: "Porto Seguro, BA — Brasil 🇧🇷"
-foco:        ["Cloud", "DevOps", "DevSecOps"]
+foco:        ["CloudSec", "DevSecOps", "AI Builder "]
 aprendendo:  ["AWS na prática", "IA aplicada ao desenvolvimento e à automação"]
 contato:     "linkedin.com/in/eucainapereira"
 ```
